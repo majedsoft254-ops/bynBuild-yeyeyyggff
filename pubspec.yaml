@@ -1,0 +1,17 @@
+name: majed_adsl_control
+description: MAJED ADSL CONTROL - bilingual router management app.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.1
+  webview_flutter: ^4.10.0
+
+
+flutter:
+  uses-material-design: true
